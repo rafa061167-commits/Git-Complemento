@@ -1,1 +1,2 @@
-print("Practica 1")
+print("estoy editando ficheros")
+print ("actulizacion")
