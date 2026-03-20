@@ -1,2 +1,2 @@
 print("estoy editando ficheros")
-print ("actulizacion")
+print ("actulizacion de fichero")
